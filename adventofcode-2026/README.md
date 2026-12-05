@@ -1,3 +1,9 @@
-*I was starting my Advent of code journey first time in this year 2026*
-> before early in 2026 I planned to solve this problems when the Dec appeared, but I forgot. Today on Dec 3 I seen a post in linkedIn by a person saying he solved todays problem, so I got remember and started things
-> So I was starting on Dec 3
+*I was starting my Advent of Code journey for the first time in 2026.*
+> Earlier in 2026, I planned to solve these problems as soon as December began, but I forgot. Today, on Dec 3, I saw a post on LinkedIn by a kind soul saying that he had solved today's problem, so I remembered and started solving them.
+> So I started on Dec 3.
+
+**Go and check the solutions**
+
+- [Day 1 - December 1](./Day1_Dec1/)
+- [Day 2 - December 2](./Day2_Dec2/)
+- [Day 3 - December 3](./Day3_Dec3/)
